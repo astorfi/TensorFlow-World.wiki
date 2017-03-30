@@ -19,10 +19,10 @@ Code Organization
 
 The source code is embedded in `code` folder.
 
-| File                | Explanation   |
-| ------------------- |:-------------:|
-| Model_Functions.py  | The body of the framework which consists of structure and axillary functions |
-| classifier.py       | The main file which has to be run |
+.. | File                | Explanation   |
+.. | ------------------- |:-------------:|
+.. | Model_Functions.py  | The body of the framework which consists of structure and axillary functions |
+.. | classifier.py       | The main file which has to be run |
 
 -----
 Input
