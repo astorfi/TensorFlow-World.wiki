@@ -48,7 +48,6 @@ Loss Function
 
 However by considering `TensorFlow official documention`__ it is numerically unstable. The reason can be due to the presence of the `log`. If the output of the network provide a very bad prediction and by normalizing that prediction we get `zero` for `y` value, then the loss goes to infinity and this is unstable. Another issue can be the explosion of the exponential. If the output of any of the neurons is large, since in the softmax we do the exponentiation, then the numerator and denominator of the softmax operation can be very large. So a trick can be add a number to all of the unscaled outputs. all the unit output values can be added by `-max{fi{i=0,...,n}}` which is the negative sign of maximum of all output values. For further reading refer to `CNN for Visual Recognition`__ Course by Stanford. Also please refer to `softmax_regression`__ for further details.
 
-'' Links
 .. __: https://www.tensorflow.org/versions/r0.11/tutorials/mnist/beginners/index.html#mnist-for-ml-beginners
 .. __: http://cs231n.github.io/linear-classify/
 .. __: http://ufldl.stanford.edu/wiki/index.php/Softmax_Regression
