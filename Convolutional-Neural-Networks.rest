@@ -11,7 +11,7 @@ The aim is to design a simple convolutional Neural Network using `TensorFlow`. T
 Model Architecture
 -------------------
 
-A custom architecture is designed. The number of output units for the last fully-connected layer is equal to the number of ``classes`` because a ``Softmax`` has been implemented for the classification task. The implemented architecture is very similar to `LeNet`__ although our architecture is implemented in a fully-convolutional fashion, i.e., there is no fully-connected layer and all fully-connected layers are transform to corresponding convolutional layer. Please refer to `this link`__ for further details about converting fully-connected layers to convolutional ones and vice versa.
+A custom architecture is designed. The number of output units for the last fully-connected layer is equal to the number of ``classes`` because a ``Softmax`` has been implemented for the classification task. The implemented architecture is very similar to `LeNet`__ although our architecture is implemented in a fully-convolutional fashion, i.e., there is no fully-connected layer and all fully-connected layers are transform to corresponding convolutional layer. Please refer to `Convolutional Neural Networks for Visual Recognition`__ online course for further details about converting fully-connected layers to convolutional ones and vice versa.
 
 .. __: http://yann.lecun.com/exdb/lenet/
 .. __: http://cs231n.github.io/convolutional-networks/
