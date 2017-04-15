@@ -65,9 +65,7 @@ However by considering `TensorFlow official documention`__ it is numerically uns
 
 Instead the ``tf.nn.softmax_cross_entropy_with_logits`` on the un-normalized logits (i.e.,  softmax_cross_entropy_with_logits is called on tf.matmul(x, W) + b), this function computes the Softmax activation internally which makes it more stable. It's good to take a look at the source code of ``TensorFlow`` for that however there is a traditional idea to overcome this problem which is add an `epsilon` number with the absolute value of `y` and take it as `y`.
 
-=======================================================
-Convolutional Neural Networks using TensorFlow Tutorial
-=======================================================
+
 
 This tutorial deals with training a classifier using convolutional
 neural networks. The source code is available at `this link <https://github.com/astorfi/TensorFlow-World/tree/master/Tutorials/3-neural_networks/convolutional-neural-network/>`_.
