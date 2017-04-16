@@ -1,5 +1,0 @@
-Welcome to TensorFlow world!
-
-This repository is aimed to provide useful and simple tutorials for using ``TensorFlow``. The focus of this effort is to prepare detailed explanations about how to leverage ``TensorFlow`` as a ``Deep Learning`` framework. The documentation is as importance as the code itself. We tried to represent concise and even verbose documentation!! The reason is to enrich the users with even ``more than enough`` information to save some of their valuable times! So please give us feedback on our effort even if you think tiny things should be modified, even the tiniest things! We greatly appreciate it because we believe there no good open source contribution without the feedback of the eager users!
-
-The documentations divided into different categories such that each one embrace the relevant tutorials. The source codes are available in the main repository under the similar names.  
