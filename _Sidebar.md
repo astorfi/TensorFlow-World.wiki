@@ -1,7 +1,7 @@
 **Introduction**
 * [[Why Tensoflow?]]
 
-**Basics**
+**Inauguration**
 * [[Welcome!]]
 
 **Neural Networks**
