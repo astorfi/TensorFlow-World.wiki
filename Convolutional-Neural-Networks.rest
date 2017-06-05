@@ -234,7 +234,7 @@ Default Parameters and Operations
 
 The function net\_arg\_scope is defined to share some attributes between
 layers. It is very useful in the cases which some attributes like 'SAME'
-padding(which is zero-padding in essense) are joint between different
+padding(which is zero-padding in essence) are joint between different
 layer. It basically does the sharing variable with some pre-definitions.
 Basically it enables us to specify different operations and/or a set of
 arguments to be passed to any of the defined operations in the
@@ -251,7 +251,7 @@ default been set to **'SAME'** by the arg\_scope operation. Now it's the
 time to explain the architecture itself by describing of how to create
 cnvolutional and pooling layers.
 
-ReLU has been used as the non-==============================================ar activation function for all the
+ReLU has been used as the activation function for all the
 layers except the last layer(embedding layer). The famous xavier
 initialization has not been used for initialization of the network and
 instead the Variance-Scaling-Initializer has been used which provided
