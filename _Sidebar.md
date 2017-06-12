@@ -10,6 +10,7 @@
 
 **Machine Learning Basics**
 * [[Linear Regeression]]
+* [[Logistic Regression]]
 
 **Neural Networks**
 * [[Convolutional Neural Networks]]
