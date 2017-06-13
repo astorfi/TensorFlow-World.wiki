@@ -9,15 +9,13 @@ Introduction
 ------------
 
 In `Linear Regression using
-TensorFlow <http://www.machinelearninguru.com/deep_learning/tensorflow/machine_learning_basics/linear_regresstion/linear_regression.html>`__
+TensorFlow <https://github.com/astorfi/TensorFlow-World/wiki/Linear-Regeression>`__
 post we described how to predict continuous-valued parameters by
 linearly modeling the system. What if the objective is to decide between
 two choices? The answer is simple: we are dealing with a classification
 problem. In this tutorial, the objective to decide whether the input
 image is digit "0" or digit "1" using Logistic Regression. In other
-word, whether it is digit "1" or not! The full source code is available
-in the associated `GitHub
-repository <https://github.com/Machinelearninguru/Deep_Learning/tree/master/TensorFlow/machine_learning_basics/logistic_regression>`__.
+word, whether it is digit "1" or not! 
 
 Dataset
 -------
